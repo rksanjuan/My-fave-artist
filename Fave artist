@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Favorite Artists</title>
+<style>
+    body { font-family: Arial, sans-serif; background-color: #f8e8ff; margin: 0; padding: 0; }
+    header { background-color: #8f4ac4; color: white; padding: 20px; text-align: center; }
+    nav { background-color: #d8b8ff; padding: 15px; text-align: center; }
+    nav a { margin: 15px; font-size: 20px; text-decoration: none; color: #4b0082; font-weight: bold; }
+    section { padding: 20px; }
+    h2 { color: #4b0082; }
+    ul { font-size: 18px; }
+    img { width: 250px; border-radius: 10px; margin: 10px; }
+</style>
+</head>
+
+<body>
+<header>
+    <h1>🎤 MY FAVORITE ARTISTS 🎵</h1>
+</header>
+
+<nav>
+    <a href="#female">Female Artist</a>
+    <a href="#male">Male Artist</a>
+    <a href="#band">Band</a>
+</nav>
+
+<section id="female">
+    <h2>🌸 Female Artist: Sabrina Carpenter</h2>
+    <p>Sabrina Carpenter is my favorite female artist. She is an amazing singer, songwriter, and performer!</p>
+
+    <img src="https://i.scdn.co/image/ab6761610000e5ebc78e03d32a7ece1a1962fa2d" alt="Sabrina Carpenter">
+    <img src="https://i.pinimg.com/736x/8d/55/7a/8d557adeed8008c40f22801aece62fa8.jpg" alt="Sabrina Carpenter">
+    <img src="https://i.pinimg.com/736x/1f/25/3a/1f253aba1f46fa92cedb4a78f66d6606.jpg" alt="Sabrina Carpenter">
+
+    <p><strong>Spotify:</strong> 
+        <a href="https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B" target="_blank">
+        Listen to Sabrina Carpenter on Spotify 🎧</a>
+    </p>
+
+    <h3>Top 10 Songs</h3>
+    <ul>
+        <li>Espresso</li>
+        <li>Please Please Please</li>
+        <li>Feather</li>
+        <li>Nonsense</li>
+        <li>Skin</li>
+        <li>Because I Liked a Boy</li>
+        <li>Fast Times</li>
+        <li>Pushing 20</li>
+        <li>Looking at Me</li>
+        <li>Thumbs</li>
+    </ul>
+</section>
+
+<hr>
+
+<section id="male">
+    <h2>🎸 Male Artist: The Weeknd</h2>
+    <p>My favorite male artist is The Weeknd.</p>
+
+    <h3>Top 10 Songs</h3>
+    <ul>
+        <li>Blinding Lights</li>
+        <li>Save Your Tears</li>
+        <li>Starboy</li>
+        <li>Call Out My Name</li>
+        <li>Die for You</li>
+        <li>Heartless</li>
+        <li>Often</li>
+        <li>The Hills</li>
+        <li>Can't Feel My Face</li>
+        <li>Earned It</li>
+    </ul>
+</section>
+
+<hr>
+
+<section id="band">
+    <h2>🎶 Band: One Direction</h2>
+    <p>My favorite band is One Direction.</p>
+
+    <h3>Top 10 Songs</h3>
+    <ul>
+        <li>What Makes You Beautiful</li>
+        <li>Night Changes</li>
+        <li>Story of My Life</li>
+        <li>Steal My Girl</li>
+        <li>Best Song Ever</li>
+        <li>One Way or Another</li>
+        <li>Live While We're Young</li>
+        <li>You & I</li>
+        <li>Perfect</li>
+        <li>History</li>
+    </ul>
+</section>
+
+<footer style="text-align:center; padding:20px; background:#8f4ac4; color:white;">
+    © 2025 My Favorite Artists Website
+</footer>
+
+</body>
+</html>
